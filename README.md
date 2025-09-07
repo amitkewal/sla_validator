@@ -48,7 +48,7 @@ pip install -r requirements.txt
 ### 4. Set your Gemini API key
 
 ```bash
-export GEMINI_API_KEY="AIzaSyBBRgDNm39KnCUtLO6or0HuIroq8-MEwn8"
+export GEMINI_API_KEY="-MEwn8"
 ```
 
 ## Usage
